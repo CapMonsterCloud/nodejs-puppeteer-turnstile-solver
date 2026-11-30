@@ -1,0 +1,19 @@
+{
+  "name": "nodejs-puppeteer-turnstile-capmonster",
+  "version": "1.0.0",
+  "description": "Puppeteer Cloudflare Turnstile solver for Node.js with the official CapMonster Cloud SDK.",
+  "main": "src/turnstile.js",
+  "scripts": {
+    "start": "node examples/solve-turnstile.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@zennolab_com/capmonstercloud-client": "^2.9.6",
+    "puppeteer": "^25.0.0"
+  },
+  "keywords": ["puppeteer", "cloudflare", "turnstile", "puppeteer-cloudflare", "captcha-solver", "nodejs", "capmonster"]
+}
