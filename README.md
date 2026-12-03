@@ -1,9 +1,11 @@
-# Puppeteer Cloudflare Turnstile Solver for Node.js with CapMonster Cloud
+# Cloudflare Turnstile Solver for Node.js Puppeteer (CapMonster Cloud)
 
 [![tests](https://github.com/CapMonsterCloud/nodejs-puppeteer-turnstile-solver/actions/workflows/test.yml/badge.svg)](https://github.com/CapMonsterCloud/nodejs-puppeteer-turnstile-solver/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Node.js 22.12+](https://img.shields.io/badge/Node.js-22.12%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Puppeteer](https://img.shields.io/badge/Puppeteer-automation-40B5A4?logo=puppeteer&logoColor=white)](https://pptr.dev/)
 
-A runnable **Node.js Puppeteer** example that solves the **Cloudflare Turnstile** captcha ("Verify you are human") with the official [CapMonster Cloud](https://capmonster.cloud/en/cloudflare-turnstile/?utm_source=github&utm_medium=repo-example&utm_campaign=nodejs-puppeteer-turnstile&utm_content=intro) SDK (`@zennolab_com/capmonstercloud-client`). Use it when Puppeteer scripts stop at a Turnstile widget on sites you own or are allowed to automate.
+A runnable **Node.js Puppeteer Cloudflare Turnstile solver**: it finds the Turnstile widget, requests a token from the official [CapMonster Cloud Cloudflare Turnstile solver](https://capmonster.cloud/en/cloudflare-turnstile/?utm_source=github&utm_medium=repo-example&utm_campaign=nodejs-puppeteer-turnstile&utm_content=intro) with the `@zennolab_com/capmonstercloud-client` SDK and puts it back into the page. Use it when Puppeteer scripts stop at a Turnstile ("Verify you are human") widget on sites you own or are allowed to automate.
 
 ## What this example does
 
@@ -57,7 +59,7 @@ npm test
 
 ## Get an API key
 
-This example needs a CapMonster Cloud account and API key. Register and get the key on the [Cloudflare Turnstile solver page](https://capmonster.cloud/en/cloudflare-turnstile/?utm_source=github&utm_medium=repo-example&utm_campaign=nodejs-puppeteer-turnstile&utm_content=cta). There you will also find pricing and the API description.
+This example needs a CapMonster Cloud account and API key. Register and get the key on the [Cloudflare Turnstile solver page](https://capmonster.cloud/en/cloudflare-turnstile/?utm_source=github&utm_medium=repo-example&utm_campaign=nodejs-puppeteer-turnstile&utm_content=cta). There you will also find pricing and the API description. New users can ask support for a $0.10 test balance after registering.
 
 ## Responsible use
 
@@ -67,3 +69,7 @@ Use this example only on websites you own or are explicitly allowed to test and 
 
 - Node.js SDK: [CapMonster Cloud Node.js SDK](https://github.com/CapMonsterCloud/capmonster-nodejs-captcha-solver)
 - Cloudflare Turnstile solving with CapMonster Cloud: [capmonster.cloud/en/cloudflare-turnstile](https://capmonster.cloud/en/cloudflare-turnstile/?utm_source=github&utm_medium=repo-example&utm_campaign=nodejs-puppeteer-turnstile&utm_content=links)
+
+---
+
+Cloudflare and Turnstile are trademarks of Cloudflare, Inc. Puppeteer is a project of the Chrome team at Google. CapMonster Cloud is not affiliated with or endorsed by these companies.
