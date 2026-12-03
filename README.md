@@ -47,6 +47,12 @@ npm test
 - **SDK errors become exceptions.** The Node SDK resolves with `{ error }` instead of throwing; the helper converts it so failures are visible.
 - **Challenge pages are detected.** A "Just a moment..." title means a full-page Cloudflare Challenge, which needs a different task type; the script stops with a clear message.
 
+## Turnstile token basics
+
+- The token goes into the hidden field `cf-turnstile-response` or into the widget callback.
+- A token is valid for about 300 seconds and can be validated only once, so request a new one for every submission and submit right away.
+- The same `TurnstileRequest` is used for Managed, Non-Interactive and Invisible widgets; you do not set the mode.
+
 ## Common errors
 
 | Symptom | Cause and fix |
